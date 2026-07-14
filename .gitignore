@@ -1,0 +1,29 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.env
+
+# Databases & Vector DBs
+*.db
+*.sqlite3
+vector_db/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+# Builds
+dist/
+build/
